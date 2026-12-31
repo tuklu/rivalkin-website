@@ -1,8 +1,8 @@
 {
- "version": 7,
- "name": "3.3.1",
- "notes": "New name, eight sports, club rankings and live matches in chat",
+ "version": 8,
+ "name": "3.3.2",
+ "notes": "Everyone shows once in the player list, and you can close this notice",
  "file": "Rivalkin.apk",
  "size": 1394624,
- "sha256": "66c37404b13389541e76a3df8815e846903a14e9e3a548c20856f8197e143952"
+ "sha256": "a4d37d7ca438e1a0b02d340b95103610352c19d94dc5ee4b5664f05cb07283d1"
 }
