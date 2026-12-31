@@ -1,8 +1,8 @@
 {
- "version": 6,
- "name": "3.3",
+ "version": 7,
+ "name": "3.3.1",
  "notes": "New name, eight sports, club rankings and live matches in chat",
  "file": "Rivalkin.apk",
  "size": 1394624,
- "sha256": "3fce16e436ead01a237bcd6a217f8a293e3013d755292029fbf34706c92cacba"
+ "sha256": "66c37404b13389541e76a3df8815e846903a14e9e3a548c20856f8197e143952"
 }
