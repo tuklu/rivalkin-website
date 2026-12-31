@@ -1,8 +1,8 @@
 {
- "version": 8,
- "name": "3.3.2",
- "notes": "Everyone shows once in the player list, and you can close this notice",
+ "version": 9,
+ "name": "3.3.3",
+ "notes": "Sign in inside the app, live scores keep up, end a league early, more room in chat",
  "file": "Rivalkin.apk",
- "size": 1394624,
- "sha256": "a4d37d7ca438e1a0b02d340b95103610352c19d94dc5ee4b5664f05cb07283d1"
+ "size": 1398720,
+ "sha256": "11e2436eb5d7ec74f134585d7889b332f6d94dcb97270ba69f3662f7f9b8e830"
 }
