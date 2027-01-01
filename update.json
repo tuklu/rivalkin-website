@@ -1,8 +1,8 @@
 {
- "version": 9,
- "name": "3.3.3",
- "notes": "Sign in inside the app, live scores keep up, end a league early, more room in chat",
+ "version": 10,
+ "name": "3.4",
+ "notes": "A feed with photos and stories, messages, club calls and a new look. Your scores stay.",
  "file": "Rivalkin.apk",
- "size": 1398720,
- "sha256": "11e2436eb5d7ec74f134585d7889b332f6d94dcb97270ba69f3662f7f9b8e830"
+ "size": 1660928,
+ "sha256": "b3a20c5a5c14c3144015f2808addd91f9a565537104166013f21865d195c61e6"
 }
