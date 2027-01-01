@@ -1,8 +1,8 @@
 {
- "version": 10,
- "name": "3.4",
- "notes": "A feed with photos and stories, messages, club calls and a new look. Your scores stay.",
+ "version": 11,
+ "name": "3.4.1",
+ "notes": "Matches on other phones show up in full, and knockout names are right.",
  "file": "Rivalkin.apk",
- "size": 1660928,
- "sha256": "b3a20c5a5c14c3144015f2808addd91f9a565537104166013f21865d195c61e6"
+ "size": 1665024,
+ "sha256": "34079b6afd637438a47f6aa5ee1e3dca83f8d81a815f92a93e4b10b686b57552"
 }
