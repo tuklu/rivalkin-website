@@ -1,8 +1,8 @@
 {
- "version": 11,
- "name": "3.4.1",
- "notes": "Matches on other phones show up in full, and knockout names are right.",
+ "version": 12,
+ "name": "3.4.2",
+ "notes": "Your whole evening on Play, and a match that never turns into an event by itself.",
  "file": "Rivalkin.apk",
- "size": 1665024,
- "sha256": "34079b6afd637438a47f6aa5ee1e3dca83f8d81a815f92a93e4b10b686b57552"
+ "size": 1669120,
+ "sha256": "ae844592d0369dc65889dca36d8044b6e6878cd0a1155d3b784b29a9b7d6176d"
 }
