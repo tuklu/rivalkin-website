@@ -1,8 +1,8 @@
 {
- "version": 12,
- "name": "3.4.2",
- "notes": "Your whole evening on Play, and a match that never turns into an event by itself.",
+ "version": 13,
+ "name": "3.5",
+ "notes": "Start playing right from a plan, new games and a chess clock, and everything shows up at once.",
  "file": "Rivalkin.apk",
- "size": 1669120,
- "sha256": "ae844592d0369dc65889dca36d8044b6e6878cd0a1155d3b784b29a9b7d6176d"
+ "size": 1697792,
+ "sha256": "7a72d5beab17becdfcc19ee539d0ab06d3a3c375400a8e5962bcd32702dcf818"
 }
