@@ -1,8 +1,8 @@
 {
- "version": 16,
- "name": "3.6.2",
- "notes": "The big scoreboard on a spare phone shows the score again, with the names under it.",
+ "version": 17,
+ "name": "3.6.3",
+ "notes": "Any phone can be the big scoreboard: from a match you watch, or nearby with one tap to accept.",
  "file": "Rivalkin.apk",
- "size": 1771520,
- "sha256": "46a815e51ebf231a47cc00a4c9811b8ea5f31374e664ef8e0bc631d6660bb1b0"
+ "size": 1775616,
+ "sha256": "2fce1dd450d6057fbd05423877e07b848a6b2cdf0e3b6899ce99b397d2df7e03"
 }
