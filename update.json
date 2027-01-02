@@ -1,8 +1,8 @@
 {
- "version": 14,
- "name": "3.6",
- "notes": "A camera and a gallery of our own, stickers and emoji in every chat, search and usernames.",
+ "version": 15,
+ "name": "3.6.1",
+ "notes": "The Start playing card shows the whole place, however long its name is.",
  "file": "Rivalkin.apk",
  "size": 1771520,
- "sha256": "21fbd0f6c28e5a696318e101d8fb122219180904fd65f39623e25583d091b480"
+ "sha256": "baa2bb5b75b2f4d6480c7bb6ef9bbfffeeaac0645b041ff3802eba4afcde6c6e"
 }
