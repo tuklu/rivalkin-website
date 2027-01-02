@@ -1,8 +1,8 @@
 {
- "version": 15,
- "name": "3.6.1",
- "notes": "The Start playing card shows the whole place, however long its name is.",
+ "version": 16,
+ "name": "3.6.2",
+ "notes": "The big scoreboard on a spare phone shows the score again, with the names under it.",
  "file": "Rivalkin.apk",
  "size": 1771520,
- "sha256": "baa2bb5b75b2f4d6480c7bb6ef9bbfffeeaac0645b041ff3802eba4afcde6c6e"
+ "sha256": "46a815e51ebf231a47cc00a4c9811b8ea5f31374e664ef8e0bc631d6660bb1b0"
 }
